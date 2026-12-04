@@ -1,0 +1,462 @@
+{
+	"contentrating" : "Everyone",
+	"description" : "[h1]Blue Archive | Tachibana Hikari[/h1]\nAn interactive Spine Live2D memorial lobby for Wallpaper Engine.\nBGM: Blue Archive OST Theme 266\n\n[h2]On-screen interactions[/h2]\n[list]\n[*]Optional intro animation\n[*]Head patting, cheek pinching, and cursor eye tracking\n[*]Interactive voice lines with synced animations, independent voice volume, and speech-bubble subtitles\n[*]Toggleable interaction-area overlay to preview clickable regions (accessible under Show Mouse Actions)\n[/list]\n\n[h2]Cursor and click effects[/h2]\n[list]\n[*]BA Mouse Effects on click and drag, with an optional persistent trail\n[/list]\n\n[h2]Display, subtitles and localization[/h2]\n[list]\n[*]2K, 4K and 8K model resolution options\n[*]Adjustable scale, X/Y position, and target frame rate (30–144 FPS)\n[*]Toggleable subtitles with adjustable X/Y position and an option to follow the Wallpaper Engine interface language\n[*]Subtitle support for English, Simplified Chinese, Traditional Chinese, Japanese, Korean and Thai (Simplified Chinese adapted from Traditional Chinese)\n[*]Wallpaper settings UI localized in English, Simplified Chinese, Traditional Chinese, Japanese, Korean and Thai\n[/list]\n\n[h2]Credits[/h2]\n[list]\n[*]Spine rendering uses [url=https://github.com/EsotericSoftware/spine-runtimes]spine-webgl[/url].\n[*]The 4K and 8K texture sets are Lanczos upscales of the supplied textures.\n[*]Thanks to [url=https://steamcommunity.com/workshop/filedetails/?id=2956165539]Blue Archive Fully Interactive L2D Mini-Collection[/url].\n[*][url=https://github.com/ZM-Kimu/Blue-Archive-Touch-Effect]Blue Archive Touch Effect[/url] by ZM-Kimu\n[/list]\n\n[quote]Blue Archive is a registered trademark of NAT GAMES Co., Ltd., NEXON Korea Corp., and Yostar, Inc.\n This project is not affiliated with, endorsed by, or connected to NAT GAMES Co., Ltd., NEXON Korea Corp., NEXON GAMES Co., Ltd., IODivision, Yostar, Inc., or any of their subsidiaries or affiliates.\n All game assets, content, and materials are copyrighted by their respective owners and are used for informational and educational purposes only.[/quote]",
+	"file" : "index.html",
+	"general" : 
+	{
+		"localization" : 
+		{
+			"en-us" : 
+			{
+				"ui_kei_bapersistenttrail" : "BA Pointer Persistent Trail",
+				"ui_kei_bapointer" : "BA Mouse Effects",
+				"ui_kei_bgmvolume" : "BGM Volume",
+				"ui_kei_dialogx" : "Subtitle X Position (%)",
+				"ui_kei_dialogy" : "Subtitle Y Position (%)",
+				"ui_kei_drawhitboxes" : "Show Interaction Areas",
+				"ui_kei_headpatting" : "Head Pat and Cheek Pinch",
+				"ui_kei_introanimation" : "Intro Animation",
+				"ui_kei_modelresolution" : "Model Resolution",
+				"ui_kei_modelresolution_2k" : "2K",
+				"ui_kei_modelresolution_4k" : "4K",
+				"ui_kei_modelresolution_8k" : "8K",
+				"ui_kei_mouseactions" : "Show Mouse Actions",
+				"ui_kei_mousetracking" : "Mouse Tracking",
+				"ui_kei_positionx" : "Position X (%)",
+				"ui_kei_positiony" : "Position Y (%)",
+				"ui_kei_scale" : "Scale",
+				"ui_kei_showdialog" : "Show Subtitles",
+				"ui_kei_subtitlelanguage" : "Subtitle Language",
+				"ui_kei_subtitlelanguage_auto" : "Follow Interface Language",
+				"ui_kei_subtitlelanguage_chinese" : "Simplified Chinese",
+				"ui_kei_subtitlelanguage_english" : "English",
+				"ui_kei_subtitlelanguage_japanese" : "Japanese",
+				"ui_kei_subtitlelanguage_korean" : "Korean",
+				"ui_kei_subtitlelanguage_thai" : "Thai",
+				"ui_kei_subtitlelanguage_traditionalchinese" : "Traditional Chinese",
+				"ui_kei_targetfps" : "Target FPS",
+				"ui_kei_voicelines" : "Voice Lines",
+				"ui_kei_voicevolume" : "Voice Volume"
+			},
+			"ja-jp" : 
+			{
+				"ui_kei_bapersistenttrail" : "BA ポインターの軌跡を常時表示",
+				"ui_kei_bapointer" : "BA マウスエフェクト",
+				"ui_kei_bgmvolume" : "BGM 音量",
+				"ui_kei_dialogx" : "字幕の横位置 (%)",
+				"ui_kei_dialogy" : "字幕の縦位置 (%)",
+				"ui_kei_drawhitboxes" : "インタラクション範囲を表示",
+				"ui_kei_headpatting" : "頭をなでる・ほっぺをつまむ",
+				"ui_kei_introanimation" : "イントロアニメーション",
+				"ui_kei_modelresolution" : "モデル解像度",
+				"ui_kei_modelresolution_2k" : "2K",
+				"ui_kei_modelresolution_4k" : "4K",
+				"ui_kei_modelresolution_8k" : "8K",
+				"ui_kei_mouseactions" : "マウス操作の設定を表示",
+				"ui_kei_mousetracking" : "視線でカーソルを追う",
+				"ui_kei_positionx" : "横位置 (%)",
+				"ui_kei_positiony" : "縦位置 (%)",
+				"ui_kei_scale" : "拡大率",
+				"ui_kei_showdialog" : "字幕を表示",
+				"ui_kei_subtitlelanguage" : "字幕の言語",
+				"ui_kei_subtitlelanguage_auto" : "インターフェースの言語に合わせる",
+				"ui_kei_subtitlelanguage_chinese" : "簡体字中国語",
+				"ui_kei_subtitlelanguage_english" : "英語",
+				"ui_kei_subtitlelanguage_japanese" : "日本語",
+				"ui_kei_subtitlelanguage_korean" : "韓国語",
+				"ui_kei_subtitlelanguage_thai" : "タイ語",
+				"ui_kei_subtitlelanguage_traditionalchinese" : "繁体字中国語",
+				"ui_kei_targetfps" : "目標 FPS",
+				"ui_kei_voicelines" : "キャラクターボイス",
+				"ui_kei_voicevolume" : "ボイス音量"
+			},
+			"ko-kr" : 
+			{
+				"ui_kei_bapersistenttrail" : "BA 포인터 궤적 항상 표시",
+				"ui_kei_bapointer" : "BA 마우스 효과",
+				"ui_kei_bgmvolume" : "배경 음악 음량",
+				"ui_kei_dialogx" : "자막 가로 위치 (%)",
+				"ui_kei_dialogy" : "자막 세로 위치 (%)",
+				"ui_kei_drawhitboxes" : "상호작용 영역 표시",
+				"ui_kei_headpatting" : "머리 쓰다듬기 및 볼 꼬집기",
+				"ui_kei_introanimation" : "인트로 애니메이션",
+				"ui_kei_modelresolution" : "모델 해상도",
+				"ui_kei_modelresolution_2k" : "2K",
+				"ui_kei_modelresolution_4k" : "4K",
+				"ui_kei_modelresolution_8k" : "8K",
+				"ui_kei_mouseactions" : "마우스 상호작용 설정 표시",
+				"ui_kei_mousetracking" : "시선으로 마우스 포인터 따라가기",
+				"ui_kei_positionx" : "가로 위치 (%)",
+				"ui_kei_positiony" : "세로 위치 (%)",
+				"ui_kei_scale" : "확대/축소",
+				"ui_kei_showdialog" : "자막 표시",
+				"ui_kei_subtitlelanguage" : "자막 언어",
+				"ui_kei_subtitlelanguage_auto" : "인터페이스 언어 따르기",
+				"ui_kei_subtitlelanguage_chinese" : "중국어 간체",
+				"ui_kei_subtitlelanguage_english" : "영어",
+				"ui_kei_subtitlelanguage_japanese" : "일본어",
+				"ui_kei_subtitlelanguage_korean" : "한국어",
+				"ui_kei_subtitlelanguage_thai" : "태국어",
+				"ui_kei_subtitlelanguage_traditionalchinese" : "중국어 번체",
+				"ui_kei_targetfps" : "목표 프레임 속도",
+				"ui_kei_voicelines" : "캐릭터 음성",
+				"ui_kei_voicevolume" : "음성 음량"
+			},
+			"th-th" : 
+			{
+				"ui_kei_bapersistenttrail" : "แสดงรอยลาก BA Pointer ค้างไว้",
+				"ui_kei_bapointer" : "เอฟเฟกต์เมาส์ BA",
+				"ui_kei_bgmvolume" : "ระดับเสียงเพลงประกอบ",
+				"ui_kei_dialogx" : "ตำแหน่งคำบรรยายแนวนอน (%)",
+				"ui_kei_dialogy" : "ตำแหน่งคำบรรยายแนวตั้ง (%)",
+				"ui_kei_drawhitboxes" : "แสดงพื้นที่โต้ตอบ",
+				"ui_kei_headpatting" : "ลูบหัวและหยิกแก้ม",
+				"ui_kei_introanimation" : "แอนิเมชันเปิดตัว",
+				"ui_kei_modelresolution" : "ความละเอียดโมเดล",
+				"ui_kei_modelresolution_2k" : "2K",
+				"ui_kei_modelresolution_4k" : "4K",
+				"ui_kei_modelresolution_8k" : "8K",
+				"ui_kei_mouseactions" : "แสดงการโต้ตอบด้วยเมาส์",
+				"ui_kei_mousetracking" : "ติดตามเมาส์",
+				"ui_kei_positionx" : "ตำแหน่งแนวนอน (%)",
+				"ui_kei_positiony" : "ตำแหน่งแนวตั้ง (%)",
+				"ui_kei_scale" : "ขนาด",
+				"ui_kei_showdialog" : "แสดงคำบรรยาย",
+				"ui_kei_subtitlelanguage" : "ภาษาคำบรรยาย",
+				"ui_kei_subtitlelanguage_auto" : "ตามภาษาอินเทอร์เฟซ",
+				"ui_kei_subtitlelanguage_chinese" : "ภาษาจีนตัวย่อ",
+				"ui_kei_subtitlelanguage_english" : "ภาษาอังกฤษ",
+				"ui_kei_subtitlelanguage_japanese" : "ภาษาญี่ปุ่น (เซิร์ฟเวอร์ญี่ปุ่น)",
+				"ui_kei_subtitlelanguage_korean" : "ภาษาเกาหลี",
+				"ui_kei_subtitlelanguage_thai" : "ภาษาไทย",
+				"ui_kei_subtitlelanguage_traditionalchinese" : "ภาษาจีนตัวเต็ม",
+				"ui_kei_targetfps" : "อัตราเฟรมเป้าหมาย",
+				"ui_kei_voicelines" : "เสียงพากย์ตัวละคร",
+				"ui_kei_voicevolume" : "ระดับเสียงพากย์"
+			},
+			"zh-chs" : 
+			{
+				"ui_kei_bapersistenttrail" : "BA 指针常驻尾迹",
+				"ui_kei_bapointer" : "BA 鼠标特效",
+				"ui_kei_bgmvolume" : "背景音乐音量",
+				"ui_kei_dialogx" : "字幕 X 位置 (%)",
+				"ui_kei_dialogy" : "字幕 Y 位置 (%)",
+				"ui_kei_drawhitboxes" : "显示交互区域",
+				"ui_kei_headpatting" : "摸头和捏脸",
+				"ui_kei_introanimation" : "入场动画",
+				"ui_kei_modelresolution" : "模型分辨率",
+				"ui_kei_modelresolution_2k" : "2K",
+				"ui_kei_modelresolution_4k" : "4K",
+				"ui_kei_modelresolution_8k" : "8K",
+				"ui_kei_mouseactions" : "显示鼠标交互选项",
+				"ui_kei_mousetracking" : "视线跟随鼠标",
+				"ui_kei_positionx" : "X 位置 (%)",
+				"ui_kei_positiony" : "Y 位置 (%)",
+				"ui_kei_scale" : "缩放",
+				"ui_kei_showdialog" : "显示字幕",
+				"ui_kei_subtitlelanguage" : "字幕语言",
+				"ui_kei_subtitlelanguage_auto" : "跟随界面语言",
+				"ui_kei_subtitlelanguage_chinese" : "简体中文",
+				"ui_kei_subtitlelanguage_english" : "英语",
+				"ui_kei_subtitlelanguage_japanese" : "日语",
+				"ui_kei_subtitlelanguage_korean" : "韩语",
+				"ui_kei_subtitlelanguage_thai" : "泰语",
+				"ui_kei_subtitlelanguage_traditionalchinese" : "繁体中文",
+				"ui_kei_targetfps" : "目标帧率",
+				"ui_kei_voicelines" : "角色语音",
+				"ui_kei_voicevolume" : "语音音量"
+			},
+			"zh-cht" : 
+			{
+				"ui_kei_bapersistenttrail" : "BA 指標常駐軌跡",
+				"ui_kei_bapointer" : "BA 滑鼠特效",
+				"ui_kei_bgmvolume" : "背景音樂音量",
+				"ui_kei_dialogx" : "字幕 X 位置 (%)",
+				"ui_kei_dialogy" : "字幕 Y 位置 (%)",
+				"ui_kei_drawhitboxes" : "顯示互動區域",
+				"ui_kei_headpatting" : "摸頭和捏臉",
+				"ui_kei_introanimation" : "進場動畫",
+				"ui_kei_modelresolution" : "模型解析度",
+				"ui_kei_modelresolution_2k" : "2K",
+				"ui_kei_modelresolution_4k" : "4K",
+				"ui_kei_modelresolution_8k" : "8K",
+				"ui_kei_mouseactions" : "顯示滑鼠互動選項",
+				"ui_kei_mousetracking" : "視線跟隨滑鼠",
+				"ui_kei_positionx" : "X 位置 (%)",
+				"ui_kei_positiony" : "Y 位置 (%)",
+				"ui_kei_scale" : "縮放",
+				"ui_kei_showdialog" : "顯示字幕",
+				"ui_kei_subtitlelanguage" : "字幕語言",
+				"ui_kei_subtitlelanguage_auto" : "跟隨介面語言",
+				"ui_kei_subtitlelanguage_chinese" : "簡體中文",
+				"ui_kei_subtitlelanguage_english" : "英語",
+				"ui_kei_subtitlelanguage_japanese" : "日語",
+				"ui_kei_subtitlelanguage_korean" : "韓語",
+				"ui_kei_subtitlelanguage_thai" : "泰語",
+				"ui_kei_subtitlelanguage_traditionalchinese" : "繁體中文",
+				"ui_kei_targetfps" : "目標影格率",
+				"ui_kei_voicelines" : "角色語音",
+				"ui_kei_voicevolume" : "語音音量"
+			}
+		},
+		"properties" : 
+		{
+			"bapersistenttrail" : 
+			{
+				"condition" : "bapointer.value == true",
+				"index" : 18,
+				"order" : 118,
+				"text" : "ui_kei_bapersistenttrail",
+				"type" : "bool",
+				"value" : false
+			},
+			"bapointer" : 
+			{
+				"index" : 17,
+				"order" : 117,
+				"text" : "ui_kei_bapointer",
+				"type" : "bool",
+				"value" : true
+			},
+			"bgmvolume" : 
+			{
+				"fraction" : false,
+				"index" : 15,
+				"max" : 100,
+				"min" : 0,
+				"order" : 115,
+				"text" : "ui_kei_bgmvolume",
+				"type" : "slider",
+				"value" : 20
+			},
+			"dialoglanguage" : 
+			{
+				"condition" : "mouseactions.value == true && voicelines.value == true",
+				"index" : 8,
+				"options" : 
+				[
+					{
+						"label" : "ui_kei_subtitlelanguage_auto",
+						"value" : "auto"
+					},
+					{
+						"label" : "ui_kei_subtitlelanguage_english",
+						"value" : "English"
+					},
+					{
+						"label" : "ui_kei_subtitlelanguage_chinese",
+						"value" : "Chinese"
+					},
+					{
+						"label" : "ui_kei_subtitlelanguage_traditionalchinese",
+						"value" : "TraditionalChinese"
+					},
+					{
+						"label" : "ui_kei_subtitlelanguage_japanese",
+						"value" : "Japanese"
+					},
+					{
+						"label" : "ui_kei_subtitlelanguage_korean",
+						"value" : "Korean"
+					},
+					{
+						"label" : "ui_kei_subtitlelanguage_thai",
+						"value" : "Thai"
+					}
+				],
+				"order" : 108,
+				"text" : "ui_kei_subtitlelanguage",
+				"type" : "combo",
+				"value" : "auto"
+			},
+			"dialogx" : 
+			{
+				"condition" : "mouseactions.value == true && voicelines.value == true && showdialog.value == true",
+				"fraction" : true,
+				"index" : 11,
+				"max" : 100,
+				"min" : 0,
+				"order" : 111,
+				"precision" : 2,
+				"step" : 0.1,
+				"text" : "ui_kei_dialogx",
+				"type" : "slider",
+				"value" : 65
+			},
+			"dialogy" : 
+			{
+				"condition" : "mouseactions.value == true && voicelines.value == true && showdialog.value == true",
+				"fraction" : true,
+				"index" : 12,
+				"max" : 100,
+				"min" : 0,
+				"order" : 112,
+				"precision" : 2,
+				"step" : 0.1,
+				"text" : "ui_kei_dialogy",
+				"type" : "slider",
+				"value" : 58
+			},
+			"drawHitboxes" : 
+			{
+				"condition" : "mouseactions.value == true",
+				"index" : 16,
+				"order" : 116,
+				"text" : "ui_kei_drawhitboxes",
+				"type" : "bool",
+				"value" : false
+			},
+			"headpatting" : 
+			{
+				"condition" : "mouseactions.value == true",
+				"index" : 13,
+				"order" : 113,
+				"text" : "ui_kei_headpatting",
+				"type" : "bool",
+				"value" : true
+			},
+			"introanimation" : 
+			{
+				"index" : 5,
+				"order" : 105,
+				"text" : "ui_kei_introanimation",
+				"type" : "bool",
+				"value" : true
+			},
+			"modelresolution" : 
+			{
+				"index" : 3,
+				"options" : 
+				[
+					{
+						"label" : "ui_kei_modelresolution_2k",
+						"value" : "2k"
+					},
+					{
+						"label" : "ui_kei_modelresolution_4k",
+						"value" : "4k"
+					},
+					{
+						"label" : "ui_kei_modelresolution_8k",
+						"value" : "8k"
+					}
+				],
+				"order" : 103,
+				"text" : "ui_kei_modelresolution",
+				"type" : "combo",
+				"value" : "2k"
+			},
+			"mouseactions" : 
+			{
+				"index" : 6,
+				"order" : 106,
+				"text" : "ui_kei_mouseactions",
+				"type" : "bool",
+				"value" : false
+			},
+			"mousetracking" : 
+			{
+				"condition" : "mouseactions.value == true",
+				"index" : 14,
+				"order" : 114,
+				"text" : "ui_kei_mousetracking",
+				"type" : "bool",
+				"value" : true
+			},
+			"positionx" : 
+			{
+				"fraction" : false,
+				"index" : 1,
+				"max" : 50,
+				"min" : -50,
+				"order" : 101,
+				"text" : "ui_kei_positionx",
+				"type" : "slider",
+				"value" : 0
+			},
+			"positiony" : 
+			{
+				"fraction" : false,
+				"index" : 2,
+				"max" : 50,
+				"min" : -50,
+				"order" : 102,
+				"text" : "ui_kei_positiony",
+				"type" : "slider",
+				"value" : 0
+			},
+			"scale" : 
+			{
+				"fraction" : true,
+				"index" : 0,
+				"max" : 2,
+				"min" : 0.1,
+				"order" : 100,
+				"precision" : 3,
+				"step" : 0.01,
+				"text" : "ui_kei_scale",
+				"type" : "slider",
+				"value" : 0.76
+			},
+			"schemecolor" : 
+			{
+				"order" : 0,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0 0 0"
+			},
+			"showdialog" : 
+			{
+				"condition" : "mouseactions.value == true && voicelines.value == true",
+				"index" : 10,
+				"order" : 110,
+				"text" : "ui_kei_showdialog",
+				"type" : "bool",
+				"value" : true
+			},
+			"targetfps" : 
+			{
+				"fraction" : false,
+				"index" : 4,
+				"max" : 144,
+				"min" : 30,
+				"order" : 104,
+				"text" : "ui_kei_targetfps",
+				"type" : "slider",
+				"value" : 60
+			},
+			"voicelines" : 
+			{
+				"condition" : "mouseactions.value == true",
+				"index" : 7,
+				"order" : 107,
+				"text" : "ui_kei_voicelines",
+				"type" : "bool",
+				"value" : true
+			},
+			"voicevolume" : 
+			{
+				"condition" : "mouseactions.value == true && voicelines.value == true",
+				"fraction" : true,
+				"index" : 9,
+				"max" : 100,
+				"min" : 0,
+				"order" : 109,
+				"precision" : 2,
+				"step" : 0.1,
+				"text" : "ui_kei_voicevolume",
+				"type" : "slider",
+				"value" : 20
+			}
+		}
+	},
+	"preview" : "preview.gif",
+	"ratingsex" : "none",
+	"ratingviolence" : "none",
+	"snapshotformat" : 1,
+	"snapshotoverlay" : "",
+	"tags" : [ "Anime" ],
+	"title" : "Blue Archive | Tachibana Hikari",
+	"type" : "web",
+	"version" : 1
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Blue Archive | Tachibana Hikari</title>
+    <style>
+      html {
+        background: #4d4d4d var(--wallpaper-cover, url("assets/loading.jpg")) center / cover no-repeat fixed;
+        /* The loading frame was captured at a wallpaper scale of 0.76 */
+        background-size: calc(max(100vw, 160vh) * var(--wallpaper-scale, 0.76) / 0.76) auto;
+        background-position: calc(50% + var(--wallpaper-position-x, 0px)) calc(50% + var(--wallpaper-position-y, 0px));
+      }
+      #canvas {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+        visibility: hidden;
+      }
+    </style>
+    <link rel="preload" href="assets/loading.jpg" as="image">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+  </head>
+  <body>
+    <div id='textbox' class='textbox'></div>
+    <canvas id="canvas"></canvas>
+    <canvas id="overlay" style="position: absolute; top: 0; left: 0; pointer-events: none;"></canvas>
+    <script src="lib/spine-webgl-4.2.js"></script>
+    <script src="js/subtitles.js"></script>
+    <script src="js/main.js"></script>
+    <div id="ba-pointer-effects" aria-hidden="true"></div>
+    <script src="lib/blue-archive-touch-effect.js"></script>
+    <script src="js/ba-pointer.js"></script>
+  </body>
+</html>
